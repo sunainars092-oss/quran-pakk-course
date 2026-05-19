@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+}
+
+.course-container {
+  padding: 30px;
+}
+
+h1 {
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: #ffd700;
+  margin-bottom: 25px;
+}
+
+/* Button Design */
+.course-btn {
+  background: #00c853;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  font-size: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.course-btn:hover {
+  background: #00e676;
+  transform: scale(1.08);
+}
+
+.course-btn:active {
+  transform: scale(0.95);
+}
+
+/* Images */
+.main-img {
+  width: 250px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.second-img {
+  width: 90%;
+  max-width: 900px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+/* Heading */
+h2 {
+  margin-top: 25px;
+  color: #ffeb3b;
+}
+button{
+  background: gold;
+  color: black;
+  font-size: 28px;
+  font-weight: bold;
+
+  padding: 15px 35px;
+
+  border: none;
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover{
+
+  background: orange;
+
+  transform: scale(1.08);
+
+  box-shadow: 0px 0px 15px gold;
+
+}
+
+button:active{
+
+  transform: scale(0.95);
+
+}
